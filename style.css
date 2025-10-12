@@ -41,6 +41,9 @@ main{
     padding: 20px 200px; 
     font-weight: 900;
 }
+.image{
+    height:100vh;
+}
 h1{
     color:rgb(211, 62, 62);
     display: flex;
@@ -124,4 +127,5 @@ article{
     main{
         padding:0;
     }
+
 }
