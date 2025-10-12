@@ -93,6 +93,9 @@ article{
 .burger.active span:nth-child(3){
     transform: rotate(-45deg) translateY(-8px);
 }
+.burger.active{
+    top:10px;
+}
 
 #scrollTopBtn {
   position: fixed;
@@ -122,7 +125,7 @@ article{
     .burger{
         display:flex;
         position:absolute;
-        right:30px;
+        right:5px;
     }
     main{
         padding:0;
@@ -132,5 +135,3 @@ article{
         height:auto;
     }
 }
-
-
